@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ob5v0w3l6q2d"]
+
+[ext_resource type="Texture2D" uid="uid://b0vafiaodnui8" path="res://deltabg.png" id="1_u2gga"]
+
+[node name="flooring\'" type="Sprite2D" unique_id=1976529647]
+texture = ExtResource("1_u2gga")

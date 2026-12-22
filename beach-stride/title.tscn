@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dqnlat6ywrjr6"]
+
+[ext_resource type="Script" uid="uid://dbmstp0bp14y4" path="res://title.gd" id="1_oyqm6"]
+[ext_resource type="Texture2D" uid="uid://37bsfb5ooyfb" path="res://icon.svg" id="1_y7k74"]
+
+[node name="Node2D" type="Node2D" unique_id=749719187]
+script = ExtResource("1_oyqm6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=744114303]
+position = Vector2(1511, 1001)
+scale = Vector2(25.773438, 16.304688)
+texture = ExtResource("1_y7k74")
+
+[node name="Button" type="Button" parent="." unique_id=2029698262]
+offset_left = 950.0
+offset_top = 1093.0
+offset_right = 2105.0
+offset_bottom = 1299.0
+theme_override_font_sizes/font_size = 50
+text = "enter wowowa"
+
+[node name="Button2" type="Button" parent="." unique_id=593161108]
+offset_left = 969.0
+offset_top = 1395.0
+offset_right = 2060.0
+offset_bottom = 1642.0
+theme_override_font_sizes/font_size = 50
+text = "settings"
+
+[node name="Label" type="Label" parent="." unique_id=1727732196]
+offset_left = 332.0
+offset_top = 495.0
+offset_right = 2699.0
+offset_bottom = 660.0
+theme_override_font_sizes/font_size = 200
+text = "BeachStride"
+horizontal_alignment = 1
+
+[connection signal="button_down" from="Button" to="." method="enter"]

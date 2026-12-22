@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bkf4c6dn72h1q"]
+
+[ext_resource type="Texture2D" uid="uid://dyqwy4f7v0nsv" path="res://deltaspace0000.png" id="1_8chgg"]
+[ext_resource type="Texture2D" uid="uid://bxy1n7qc4bxbl" path="res://deltaspace0001.png" id="2_snaem"]
+[ext_resource type="Script" uid="uid://den4slv2hbgtn" path="res://skies.gd" id="3_snaem"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p4fnn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8chgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_snaem")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1524838482]
+sprite_frames = SubResource("SpriteFrames_p4fnn")
+autoplay = "default"
+frame_progress = 0.5921697
+script = ExtResource("3_snaem")
