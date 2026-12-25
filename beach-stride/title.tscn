@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dbmstp0bp14y4" path="res://title.gd" id="1_oyqm6"]
 [ext_resource type="Texture2D" uid="uid://37bsfb5ooyfb" path="res://icon.svg" id="1_y7k74"]
+[ext_resource type="PackedScene" uid="uid://wrnhoo4ud2mw" path="res://settings.tscn" id="3_kpexm"]
 
 [node name="Node2D" type="Node2D" unique_id=749719187]
 script = ExtResource("1_oyqm6")
@@ -33,7 +34,15 @@ offset_top = 495.0
 offset_right = 2699.0
 offset_bottom = 660.0
 theme_override_font_sizes/font_size = 200
-text = "BeachStride"
+text = "bg wowowowowowowo"
 horizontal_alignment = 1
 
+[node name="settingpage" parent="." unique_id=1270606857 instance=ExtResource("3_kpexm")]
+visible = false
+offset_left = 81.0
+offset_top = 63.0
+offset_right = 81.0
+offset_bottom = 63.0
+
 [connection signal="button_down" from="Button" to="." method="enter"]
+[connection signal="pressed" from="Button2" to="." method="SETTING"]
